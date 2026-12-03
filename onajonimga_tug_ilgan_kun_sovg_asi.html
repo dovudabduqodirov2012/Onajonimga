@@ -1,0 +1,1277 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Onajon, Tug‘ilgan Kuningiz Muborak Bo‘lsin! ❤️ — Dovud</title>
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts: Cormorant Garamond, Playfair Display & Plus Jakarta Sans (Lotin o'zbek harflarini to'liq qo'llab-quvvatlaydi) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            midnight: '#07040d',
+            royal: '#1f0c38',
+            roseGlow: '#ff5e9c',
+            champagne: '#ffd166',
+            amberGold: '#f5b041',
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', '"Cormorant Garamond"', 'Georgia', 'serif'],
+            poetic: ['"Cormorant Garamond"', '"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    :root {
+      --bg-midnight: #07040d;
+      --bg-royal: #1f0c38;
+      --pink-accent: #ff5e9c;
+      --gold-accent: #ffd166;
+      --gold-deep: #f5b041;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      min-height: 100%;
+      background-color: var(--bg-midnight);
+      color: #ffffff;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* Dinamik romantik va hashamatli orqa fon */
+    .luxury-bg {
+      background:
+        radial-gradient(circle at 18% 18%, rgba(255, 94, 156, 0.16) 0%, transparent 45%),
+        radial-gradient(circle at 82% 22%, rgba(255, 209, 102, 0.14) 0%, transparent 45%),
+        radial-gradient(circle at 50% 80%, rgba(92, 24, 145, 0.35) 0%, transparent 60%),
+        linear-gradient(145deg, #07040d 0%, #150726 48%, #1f0c38 100%);
+      transition: background 2.5s ease-in-out;
+    }
+
+    .luxury-bg.finale-bloom {
+      background:
+        radial-gradient(circle at 20% 15%, rgba(255, 94, 156, 0.32) 0%, transparent 50%),
+        radial-gradient(circle at 80% 25%, rgba(255, 209, 102, 0.28) 0%, transparent 50%),
+        radial-gradient(circle at 50% 60%, rgba(168, 44, 128, 0.34) 0%, transparent 65%),
+        linear-gradient(155deg, #12061f 0%, #2a0e44 48%, #3c1347 100%);
+    }
+
+    /* To'liq ekranli effektlar kanvasi */
+    #fx-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 5;
+    }
+
+    /* Suzuvchi yulduzcha va gulbarg qatlami */
+    #ambient-layer {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 4;
+      overflow: hidden;
+    }
+
+    /* Oltin-pushti yaltiroq matn effekti */
+    .gold-pink-text {
+      background: linear-gradient(135deg, #ffffff 0%, #ffd166 42%, #ff85b3 78%, #ffd166 100%);
+      background-size: 220% auto;
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      animation: shimmerText 6s linear infinite;
+    }
+
+    .signature-glow {
+      background: linear-gradient(90deg, #ffd166 0%, #ffffff 30%, #ff6fa5 65%, #ffd166 100%);
+      background-size: 200% auto;
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      animation: shimmerText 4.5s ease-in-out infinite;
+      filter: drop-shadow(0 0 18px rgba(255, 209, 102, 0.45)) drop-shadow(0 0 32px rgba(255, 94, 156, 0.45));
+    }
+
+    @keyframes shimmerText {
+      0% { background-position: 0% center; }
+      100% { background-position: 200% center; }
+    }
+
+    /* Shishasimon (Glassmorphism) premium karta */
+    .royal-glass {
+      background: linear-gradient(160deg, rgba(35, 14, 62, 0.72) 0%, rgba(16, 7, 29, 0.84) 100%);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid rgba(255, 209, 102, 0.28);
+      box-shadow:
+        0 24px 65px rgba(0, 0, 0, 0.65),
+        inset 0 1px 0 rgba(255, 255, 255, 0.14),
+        0 0 40px rgba(255, 94, 156, 0.14);
+    }
+
+    /* Yurak urishi va yorqin tugma effekti */
+    .btn-yes-glow {
+      background: linear-gradient(135deg, #ff4b91 0%, #ff758c 45%, #f5b041 100%);
+      box-shadow:
+        0 10px 30px rgba(255, 75, 145, 0.48),
+        0 0 22px rgba(255, 209, 102, 0.38),
+        inset 0 1px 1px rgba(255, 255, 255, 0.45);
+      animation: pulseHeartBtn 2.2s infinite ease-in-out;
+      transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.35s ease;
+    }
+
+    .btn-yes-glow:hover {
+      box-shadow:
+        0 14px 38px rgba(255, 75, 145, 0.7),
+        0 0 34px rgba(255, 209, 102, 0.65);
+    }
+
+    @keyframes pulseHeartBtn {
+      0%, 100% { transform: scale(var(--yes-scale, 1)); }
+      50% { transform: scale(calc(var(--yes-scale, 1) * 1.05)); }
+    }
+
+    /* Sahifalararo silliq o'tish */
+    .stage-panel {
+      transition: opacity 1s cubic-bezier(0.22, 1, 0.36, 1), transform 1s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .stage-hidden {
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(20px) scale(0.97);
+      position: absolute;
+      inset: 0;
+    }
+
+    .stage-visible {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translateY(0) scale(1);
+      position: relative;
+    }
+
+    /* Tabrik matnlari animatsiyasi */
+    .wish-enter {
+      animation: wishFadeIn 1.1s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    .wish-exit {
+      animation: wishFadeOut 0.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    @keyframes wishFadeIn {
+      0% {
+        opacity: 0;
+        transform: translateY(24px) scale(0.94);
+        filter: blur(6px);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+        filter: blur(0);
+      }
+    }
+
+    @keyframes wishFadeOut {
+      0% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+        filter: blur(0);
+      }
+      100% {
+        opacity: 0;
+        transform: translateY(-20px) scale(1.03);
+        filter: blur(5px);
+      }
+    }
+
+    /* Mayin suzuvchi gul va yorug'lik animatsiyasi */
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-12px) rotate(2.5deg); }
+    }
+
+    .animate-float-slow {
+      animation: floatSlow 6s ease-in-out infinite;
+    }
+
+    /* Ochiluvchi gulbarg (Stage 3 Bloom) */
+    @keyframes petalFall {
+      0% {
+        transform: translate3d(0, -10vh, 0) rotate(0deg) scale(0.8);
+        opacity: 0;
+      }
+      15% {
+        opacity: 0.9;
+      }
+      85% {
+        opacity: 0.85;
+      }
+      100% {
+        transform: translate3d(var(--drift-x, 60px), 108vh, 0) rotate(360deg) scale(1.05);
+        opacity: 0;
+      }
+    }
+
+    .falling-petal {
+      position: absolute;
+      top: -40px;
+      animation: petalFall var(--fall-dur, 11s) linear infinite;
+      animation-delay: var(--fall-delay, 0s);
+    }
+
+    /* Chiroyli skrollbar */
+    ::-webkit-scrollbar {
+      width: 7px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #07040d;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: linear-gradient(180deg, #ff5e9c, #ffd166);
+      border-radius: 9999px;
+    }
+
+    /* Rasm ramkalari uchun oltin nur */
+    .floral-frame {
+      position: relative;
+      overflow: hidden;
+      border-radius: 1.5rem;
+      border: 1.5px solid rgba(255, 209, 102, 0.35);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.55), 0 0 25px rgba(255, 94, 156, 0.18);
+      background: linear-gradient(135deg, #270e44, #43144a);
+    }
+
+    .floral-frame img {
+      transition: transform 1.2s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .floral-frame:hover img {
+      transform: scale(1.06);
+    }
+  </style>
+</head>
+<body class="luxury-bg min-h-screen text-white selection:bg-roseGlow selection:text-white">
+
+  <!-- Jonli mushakbozlik, yulduzcha, konfetti va yurakchalar kanvasi -->
+  <canvas id="fx-canvas"></canvas>
+
+  <!-- Atirgul barglari va mayin porlashlar qatlami -->
+  <div id="ambient-layer"></div>
+
+  <!-- Yuqori o'ng burchakdagi ovoz va boshqaruv tugmalari (2-bosqichdan boshlab ko'rinadi) -->
+  <div id="top-controls" class="fixed top-4 right-4 z-50 hidden items-center gap-2.5">
+    <button id="audio-toggle-btn" type="button" aria-label="Musiqani yoqish yoki o‘chirish"
+      class="royal-glass flex items-center gap-2 px-3.5 py-2.5 rounded-full text-xs sm:text-sm font-medium text-champagne hover:border-champagne/60 transition active:scale-95 cursor-pointer">
+      <span id="audio-icon" class="text-base">🎵</span>
+      <span id="audio-label" class="hidden sm:inline">Musiqa: Yoqilgan</span>
+    </button>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 1-BOSQICH: BOSHLANISH SAHIFASI (Qorong'i yulduzli fonda sirli taklif) -->
+  <!-- ===================================================================== -->
+  <main id="stage-1" class="stage-panel stage-visible relative z-20 min-h-screen flex items-center justify-center px-4 py-10">
+    <div class="max-w-xl w-full text-center">
+      
+      <!-- Yuqoridagi oltin atirgul va yulduzcha bezagi -->
+      <div class="inline-flex items-center justify-center mb-6 animate-float-slow">
+        <div class="relative p-4 rounded-full bg-gradient-to-br from-roseGlow/20 via-champagne/15 to-royal/50 border border-champagne/35 shadow-[0_0_45px_rgba(255,94,156,0.35)]">
+          <!-- Maxsus chizilgan oltin-pushti atirgul SVG -->
+          <svg class="w-14 h-14 sm:w-16 sm:h-16" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="roseGrad1" x1="12" y1="8" x2="52" y2="54" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#FFD166"/>
+                <stop offset="50%" stop-color="#FF5E9C"/>
+                <stop offset="100%" stop-color="#B8296B"/>
+              </linearGradient>
+              <linearGradient id="leafGrad1" x1="16" y1="42" x2="48" y2="58" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#FFD166"/>
+                <stop offset="100%" stop-color="#C98A1E"/>
+              </linearGradient>
+            </defs>
+            <path d="M32 10C23 10 16 17 16 26C16 35 23 42 32 42C41 42 48 35 48 26C48 17 41 10 32 10Z" fill="url(#roseGrad1)" fill-opacity="0.25" stroke="url(#roseGrad1)" stroke-width="2"/>
+            <path d="M32 14C26.5 14 22 18.5 22 24C22 29.5 26.5 34 32 34C37.5 34 42 29.5 42 24C42 18.5 37.5 14 32 14Z" fill="url(#roseGrad1)" fill-opacity="0.55"/>
+            <path d="M27 23C27 20.2 29.2 18 32 18C34.8 18 37 20.2 37 23C37 25.8 34.8 28 32 28C29.8 28 28 26.2 28 24C28 22.3 29.3 21 31 21" stroke="#FFF6D6" stroke-width="2" stroke-linecap="round"/>
+            <path d="M32 42V56" stroke="url(#leafGrad1)" stroke-width="2.2" stroke-linecap="round"/>
+            <path d="M32 49C26 49 21 46 19 42C24 41 29 43 32 49Z" fill="url(#leafGrad1)" fill-opacity="0.85"/>
+            <path d="M32 47C38 47 43 44 45 40C40 39 35 41 32 47Z" fill="url(#leafGrad1)" fill-opacity="0.85"/>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Asosiy kirish kartochkasi -->
+      <div class="royal-glass rounded-3xl p-7 sm:p-11 relative overflow-hidden">
+        <!-- Burchakdagi yorug'lik nurlari -->
+        <div class="absolute -top-20 -left-20 w-44 h-44 bg-roseGlow/20 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute -bottom-20 -right-20 w-44 h-44 bg-champagne/20 rounded-full blur-3xl pointer-events-none"></div>
+
+        <p class="uppercase tracking-[0.25em] text-xs sm:text-sm text-champagne/90 font-semibold mb-4">
+          ✨ Maxsus Sovg‘a ✨
+        </p>
+
+        <h1 class="font-serif text-2xl sm:text-4xl md:text-[2.5rem] font-bold leading-snug sm:leading-tight gold-pink-text mb-6">
+          «Onajon, siz uchun ajoyib bir sovg‘am bor! Uni ko‘rishga tayyormisiz?»
+        </h1>
+
+        <p class="text-white/75 text-sm sm:text-base max-w-md mx-auto mb-8 leading-relaxed">
+          Qalbingizni quvonch va mehrga to‘ldiruvchi unutilmas lahza sizni kutmoqda...
+        </p>
+
+        <!-- Kulgili va mehrli javob chiqadigan joy ("Yo'q" bosilganda) -->
+        <div id="no-response-box" class="min-h-[3.25rem] flex items-center justify-center mb-6 px-3">
+          <p id="no-response-text" class="text-champagne font-medium text-sm sm:text-base italic transition-all duration-300 opacity-0">
+            <!-- JS orqali to'ldiriladi -->
+          </p>
+        </div>
+
+        <!-- Ikkita tugma: "Ha ❤️" va "Yo'q" -->
+        <div class="flex flex-wrap items-center justify-center gap-4 sm:gap-6 relative min-h-[68px]">
+          <button id="btn-yes" type="button"
+            class="btn-yes-glow cursor-pointer px-8 sm:px-10 py-3.5 sm:py-4 rounded-full text-white font-bold text-lg sm:text-xl tracking-wide flex items-center gap-2 z-10">
+            <span>Ha ❤️</span>
+          </button>
+
+          <button id="btn-no" type="button"
+            class="cursor-pointer px-7 sm:px-8 py-3.5 sm:py-4 rounded-full bg-white/10 hover:bg-white/15 border border-white/25 text-white/85 font-medium text-base sm:text-lg backdrop-blur-md transition-all duration-300 active:scale-95">
+            Yo‘q
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- 2-BOSQICH: BAYRAM SAHIFASI (1 daqiqalik mushakbozlik va tilaklar)     -->
+  <!-- ===================================================================== -->
+  <section id="stage-2" class="stage-panel stage-hidden z-20 min-h-screen flex flex-col items-center justify-between px-4 py-8 sm:py-12">
+    
+    <!-- Yuqori sarlavha -->
+    <header class="text-center mt-2 sm:mt-4 z-10">
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 border border-champagne/30 backdrop-blur-md mb-3">
+        <span class="text-champagne text-sm">👑</span>
+        <span class="text-xs sm:text-sm font-medium tracking-wider uppercase text-champagne">Dunyodagi Eng Aziz Inson Uchun</span>
+        <span class="text-champagne text-sm">👑</span>
+      </div>
+      <h2 class="font-serif text-2xl sm:text-4xl font-bold gold-pink-text drop-shadow">
+        Tug‘ilgan Kuningiz Muborak, Onajon!
+      </h2>
+    </header>
+
+    <!-- Markaziy tilaklar va gul bezaklari -->
+    <div class="w-full max-w-4xl my-auto py-6 flex flex-col items-center justify-center relative z-10">
+      
+      <!-- Yon tomonlardagi bezakli gul rasmlari (katta ekranlarda) -->
+      <div class="hidden lg:block absolute -left-8 top-1/2 -translate-y-1/2 w-40 h-52 floral-frame animate-float-slow opacity-90">
+        <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=500&q=80"
+             alt="Pushti atirgullar"
+             onerror="this.style.display='none'"
+             class="w-full h-full object-cover" />
+        <div class="absolute inset-0 bg-gradient-to-t from-midnight/70 via-transparent to-transparent"></div>
+      </div>
+
+      <div class="hidden lg:block absolute -right-8 top-1/2 -translate-y-1/2 w-40 h-52 floral-frame animate-float-slow opacity-90" style="animation-delay: 2s;">
+        <img src="https://images.unsplash.com/photo-1561181286-d3fee7d55364?auto=format&fit=crop&w=500&q=80"
+             alt="Bayram guldastasi"
+             onerror="this.style.display='none'"
+             class="w-full h-full object-cover" />
+        <div class="absolute inset-0 bg-gradient-to-t from-midnight/70 via-transparent to-transparent"></div>
+      </div>
+
+      <!-- Asosiy tilak kartochkasi -->
+      <div class="royal-glass w-full max-w-2xl rounded-[2rem] p-7 sm:p-12 text-center relative overflow-hidden">
+        <!-- Mayin nurlar -->
+        <div class="absolute -top-24 left-1/2 -translate-x-1/2 w-72 h-40 bg-roseGlow/25 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute -bottom-24 left-1/2 -translate-x-1/2 w-72 h-40 bg-champagne/20 rounded-full blur-3xl pointer-events-none"></div>
+
+        <!-- Yuqori gul bezagi -->
+        <div class="flex justify-center items-center gap-3 mb-5 text-2xl sm:text-3xl">
+          <span>🌹</span>
+          <span class="text-champagne text-xl">✨</span>
+          <span>💖</span>
+          <span class="text-champagne text-xl">✨</span>
+          <span>🌹</span>
+        </div>
+
+        <!-- Navbatma-navbat chiqadigan tilak konteyneri (Hech qanday taymer yo'q) -->
+        <div id="wish-display-wrapper" class="min-h-[150px] sm:min-h-[170px] flex flex-col items-center justify-center px-2">
+          <p id="wish-text" class="font-poetic text-2xl sm:text-4xl font-semibold italic leading-relaxed text-white drop-shadow-[0_2px_12px_rgba(255,94,156,0.35)]">
+            <!-- JS orqali navbatma-navbat yangilanadi -->
+          </p>
+          <p id="wish-subtext" class="mt-4 text-sm sm:text-base text-champagne/90 font-medium tracking-wide">
+            <!-- Qo'shimcha mehrli satr -->
+          </p>
+        </div>
+
+        <!-- Pastki yurak va yulduz bezagi -->
+        <div class="mt-6 flex items-center justify-center gap-2">
+          <span class="h-[1px] w-14 bg-gradient-to-r from-transparent to-champagne/60"></span>
+          <span class="text-roseGlow text-lg animate-pulse">❤️</span>
+          <span class="h-[1px] w-14 bg-gradient-to-l from-transparent to-champagne/60"></span>
+        </div>
+      </div>
+
+      <!-- Mobil ekranlar uchun kichik gul galereyasi -->
+      <div class="grid grid-cols-2 gap-3 w-full max-w-sm mt-5 lg:hidden">
+        <div class="floral-frame h-28">
+          <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=400&q=80"
+               alt="Atirgul"
+               onerror="this.style.display='none'"
+               class="w-full h-full object-cover" />
+        </div>
+        <div class="floral-frame h-28">
+          <img src="https://images.unsplash.com/photo-1561181286-d3fee7d55364?auto=format&fit=crop&w=400&q=80"
+               alt="Guldasta"
+               onerror="this.style.display='none'"
+               class="w-full h-full object-cover" />
+        </div>
+      </div>
+    </div>
+
+    <!-- Pastki qism: hech qanday sekundomer ko'rsatilmaydi, faqat mayin eslatma -->
+    <footer class="text-center z-10 pb-2">
+      <p class="text-white/60 text-xs sm:text-sm italic">
+        Siz uchun eng samimiy tilaklar va bayram mushakbozligi davom etmoqda... ✨
+      </p>
+    </footer>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 3-BOSQICH: YAKUNIY SAHIFA (Gullar, Tabriknoma, Uzun She'r va Imzo)   -->
+  <!-- ===================================================================== -->
+  <section id="stage-3" class="stage-panel stage-hidden z-20 min-h-screen px-4 py-10 sm:py-16">
+    <div class="max-w-5xl mx-auto">
+
+      <!-- Yuqori tantanali sarlavha -->
+      <div class="text-center mb-10 sm:mb-14">
+        <div class="inline-flex items-center gap-2.5 px-5 py-2 rounded-full bg-gradient-to-r from-roseGlow/25 via-champagne/20 to-roseGlow/25 border border-champagne/40 mb-4 shadow-lg">
+          <span>🌸</span>
+          <span class="text-xs sm:text-sm font-semibold uppercase tracking-[0.2em] text-champagne">Qalbim To‘ridan Chiqqan Izhor</span>
+          <span>🌸</span>
+        </div>
+
+        <h1 class="font-serif text-3xl sm:text-5xl md:text-6xl font-extrabold gold-pink-text leading-tight mb-4">
+          Tug‘ilgan Kuningiz Muborak Bo‘lsin, Mehribon Onajonim!
+        </h1>
+
+        <p class="text-white/85 text-base sm:text-lg max-w-2xl mx-auto leading-relaxed">
+          Siz mening hayotimdagi eng yorug‘ quyosh, eng pokiza duo va eng buyuk baxt manbaisiz.
+        </p>
+      </div>
+
+      <!-- Onaga bag'ishlangan chiroyli gullar va guldastalar galereyasi -->
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6 mb-12">
+        <div class="floral-frame h-56 sm:h-64 group">
+          <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=700&q=85"
+               alt="Bahoriy gullar"
+               onerror="this.style.display='none'"
+               class="w-full h-full object-cover" />
+          <div class="absolute inset-0 bg-gradient-to-t from-midnight/85 via-midnight/20 to-transparent flex items-end p-4">
+            <p class="font-poetic italic text-lg text-champagne">«Hayotingiz doimo gullardek chiroyli bo‘lsin»</p>
+          </div>
+        </div>
+
+        <div class="floral-frame h-56 sm:h-64 group">
+          <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=700&q=85"
+               alt="Qizil va pushti atirgullar"
+               onerror="this.style.display='none'"
+               class="w-full h-full object-cover" />
+          <div class="absolute inset-0 bg-gradient-to-t from-midnight/85 via-midnight/20 to-transparent flex items-end p-4">
+            <p class="font-poetic italic text-lg text-roseGlow">«Mehringiz oldida butun dunyo ta’zimda»</p>
+          </div>
+        </div>
+
+        <div class="floral-frame h-56 sm:h-64 group">
+          <img src="https://images.unsplash.com/photo-1526047932273-341f2a7631f9?auto=format&fit=crop&w=700&q=85"
+               alt="Nafis atirgullar guldastasi"
+               onerror="this.style.display='none'"
+               class="w-full h-full object-cover" />
+          <div class="absolute inset-0 bg-gradient-to-t from-midnight/85 via-midnight/20 to-transparent flex items-end p-4">
+            <p class="font-poetic italic text-lg text-champagne">«Yuzingizdan hech qachon tabassum arimasin»</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Asosiy Hashamatli Tabriknoma va O'g'il Tomonidan Yozilgan Uzun She'r -->
+      <div class="royal-glass rounded-[2.25rem] p-6 sm:p-12 md:p-16 relative overflow-hidden border-2 border-champagne/35">
+        
+        <!-- Bezakli oltin burchaklar (SVG) -->
+        <svg class="w-16 h-16 sm:w-24 sm:h-24 text-champagne/40 absolute top-3 left-3 pointer-events-none" viewBox="0 0 100 100" fill="none">
+          <path d="M5 95V25C5 13.9543 13.9543 5 25 5H95" stroke="currentColor" stroke-width="2"/>
+          <circle cx="22" cy="22" r="4" fill="currentColor"/>
+          <path d="M12 55C12 30 30 12 55 12" stroke="currentColor" stroke-width="1.2" stroke-dasharray="3 3"/>
+        </svg>
+        <svg class="w-16 h-16 sm:w-24 sm:h-24 text-champagne/40 absolute top-3 right-3 rotate-90 pointer-events-none" viewBox="0 0 100 100" fill="none">
+          <path d="M5 95V25C5 13.9543 13.9543 5 25 5H95" stroke="currentColor" stroke-width="2"/>
+          <circle cx="22" cy="22" r="4" fill="currentColor"/>
+          <path d="M12 55C12 30 30 12 55 12" stroke="currentColor" stroke-width="1.2" stroke-dasharray="3 3"/>
+        </svg>
+        <svg class="w-16 h-16 sm:w-24 sm:h-24 text-champagne/40 absolute bottom-3 left-3 -rotate-90 pointer-events-none" viewBox="0 0 100 100" fill="none">
+          <path d="M5 95V25C5 13.9543 13.9543 5 25 5H95" stroke="currentColor" stroke-width="2"/>
+          <circle cx="22" cy="22" r="4" fill="currentColor"/>
+        </svg>
+        <svg class="w-16 h-16 sm:w-24 sm:h-24 text-champagne/40 absolute bottom-3 right-3 rotate-180 pointer-events-none" viewBox="0 0 100 100" fill="none">
+          <path d="M5 95V25C5 13.9543 13.9543 5 25 5H95" stroke="currentColor" stroke-width="2"/>
+          <circle cx="22" cy="22" r="4" fill="currentColor"/>
+        </svg>
+
+        <!-- Tabriknoma kirish so'zi -->
+        <div class="text-center max-w-3xl mx-auto mb-10">
+          <div class="text-3xl sm:text-4xl mb-4">💐 👑 💐</div>
+          <h2 class="font-serif text-2xl sm:text-4xl font-bold text-champagne mb-5">
+            Aziz va Qadrdon Onajonimga Tabriknoma
+          </h2>
+          <p class="text-white/90 text-base sm:text-lg leading-relaxed font-normal">
+            Bugun olamdagi eng muqaddas, eng mehribon va eng go‘zal inson — sizning tavallud ayyomingiz! 
+            Menga hayot berganingiz, tunlarni bedor o‘tkazib alla aytganingiz, har bir qadamimni duo bilan yoritganingiz uchun sizdan bir umr qarzdorman. 
+            Allohim sizni hamisha o‘z panohida asrasin, umringiz uzoq, taningiz sog‘, qalbingiz esa doimo xotirjam va quvonchga to‘la bo‘lsin!
+          </p>
+        </div>
+
+        <!-- Oltin ajratuvchi chiziq -->
+        <div class="flex items-center justify-center gap-4 my-8">
+          <span class="h-[1px] w-20 sm:w-32 bg-gradient-to-r from-transparent to-champagne"></span>
+          <span class="text-roseGlow text-xl">🌹</span>
+          <span class="text-champagne text-sm">✦</span>
+          <span class="text-roseGlow text-xl">🌹</span>
+          <span class="h-[1px] w-20 sm:w-32 bg-gradient-to-l from-transparent to-champagne"></span>
+        </div>
+
+        <!-- ONAJONGA BAG'ISHLANGAN TA'SIRLI, QOFIYALI VA UZUN SHE'R -->
+        <article class="max-w-2xl mx-auto text-center">
+          <h3 class="font-serif italic text-xl sm:text-3xl text-roseGlow font-semibold mb-8">
+            «Dunyodagi Eng Go‘zal Onamga»
+          </h3>
+
+          <div class="font-poetic text-xl sm:text-2xl md:text-[1.6rem] leading-[1.85] text-white/95 space-y-7 tracking-wide">
+            
+            <!-- 1-band -->
+            <p class="italic">
+              Ko‘zlarim ochsam-u ko‘rsam yuzingiz,<br/>
+              Quyoshdek taft berar har bir so‘zingiz.<br/>
+              Dunyoda tengi yo‘q jannat o‘zingiz,<br/>
+              Baxtimning sarvari — aziz Onajon!
+            </p>
+
+            <!-- 2-band -->
+            <p class="italic">
+              Tunlari uxlamay alla aytdingiz,<br/>
+              Mening deb rohat-u orom qaytdi-ngiz,<br/>
+              G‘amlarim ko‘tardingiz, dardim artdingiz,<br/>
+              Mehri daryo, qalbi dengiz Onajon!
+            </p>
+
+            <!-- 3-band -->
+            <p class="italic">
+              Yuz yoshga kiring siz, dard ne bilmasdan,<br/>
+              Tabassum arimasin chehrangizdan hech.<br/>
+              O‘g‘lingiz boshini ko‘kka ko‘targan —<br/>
+              Sizdek farishtamga ming ta’zim bo‘lsin!
+            </p>
+
+          </div>
+
+          <!-- She'r oxiridagi katta, yorqin va hashamatli imzo -->
+          <div class="mt-12 pt-8 border-t border-champagne/30">
+            <p class="text-xs sm:text-sm uppercase tracking-[0.28em] text-champagne/80 mb-3">
+              Cheksiz mehr va hurmat ila
+            </p>
+            <div class="font-serif text-2xl sm:text-4xl md:text-5xl font-extrabold signature-glow leading-snug py-2">
+              «Sizning sevimli o‘g‘lingiz — Dovud ❤️»
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Pastki interaktiv tugma: Mushakbozlikni qayta uchirish -->
+      <div class="text-center mt-10 mb-6 flex flex-wrap justify-center gap-4">
+        <button id="btn-extra-fireworks" type="button"
+          class="royal-glass cursor-pointer px-7 py-3.5 rounded-full text-champagne font-semibold text-sm sm:text-base hover:border-champagne transition active:scale-95 flex items-center gap-2 shadow-lg">
+          <span>🎆</span>
+          <span>Yana Mushakbozlik Uchiring!</span>
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+  <script>
+    /**
+     * =========================================================================
+     * ONAJON UCHUN BAYRAM VEB-SAYTI — INTERAKTIV LOGIKA, MUSIQA VA EFFEKTLAR
+     * =========================================================================
+     */
+
+    // 1. Holat (State) boshqaruvi
+    const state = {
+      currentStage: 1,
+      noClickCount: 0,
+      yesScale: 1,
+      isMusicPlaying: false,
+      audioCtx: null,
+      musicTimer: null,
+      celebrationTimer: null,
+      wishInterval: null,
+      fireworkInterval: null
+    };
+
+    // "Yo'q" tugmasi bosilganda chiqadigan mehrli va kulgili javoblar
+    const funnyLovingNoResponses = [
+      "Voy, onajon, tugma adashib ketdi shekilli! 😄 «Ha ❤️» ni bosing!",
+      "Yo‘q deyish mumkin emas-ku, axir bugun sizning bayramingiz! 🌸",
+      "Keling, bir marta «Ha ❤️» tugmasini bosing, juda xursand bo‘lasiz! ✨",
+      "Sizsiz bayram boshlanmaydi-ku, mehribon onajonim! 💖",
+      "Bu tugma faqat hazil uchun edi, asosiysi — «Ha ❤️» tugmasi! 😊",
+      "O‘g‘lingiz Dovud siz uchun maxsus tayyorladi, albatta ko‘rishingiz kerak! 🌹",
+      "Qarang, «Ha ❤️» tugmasi ham sizni intizorlik bilan kutyapti! 👑"
+    ];
+
+    // 2-bosqichda 1 daqiqa davomida (har 5 soniyada 12 ta tilak = 60 soniya) chiqadigan samimiy tilaklar
+    const birthdayWishes = [
+      {
+        main: "«Onajon, borligingiz — mening eng katta baxtim!»",
+        sub: "Siz bor ekansiz, hayotim doimo nurafshon va go‘zal."
+      },
+      {
+        main: "«Sizning mehringiz dunyodagi eng bebaho boylikdir.»",
+        sub: "Hech bir xazina sizning birgina tabassumingizga teng kelolmaydi."
+      },
+      {
+        main: "«Har doim sog‘-salomat, baxtli va yuzingizdan tabassum arimay yashang!»",
+        sub: "Allohim sizga uzoq va mazmunli umr ato etsin."
+      },
+      {
+        main: "«Sizdek mehribon insonning farzandi bo‘lish men uchun katta baxt.»",
+        sub: "Har bir yutug‘imda sizning duolaringiz mujassam."
+      },
+      {
+        main: "«Dunyodagi barcha go‘zalliklar sizga munosib, onajon!»",
+        sub: "Bahor gullari ham sizning qalbingizdek nafis emas."
+      },
+      {
+        main: "«Bedoringiz o‘tgan har bir tun uchun sizga ming bor ta’zim!»",
+        sub: "Mening tinchim deb o‘z oromingizdan kechgan farishtamsiz."
+      },
+      {
+        main: "«Ko‘zlaringizdan hech qachon yosh oqmasin, faqat quvonchdan porlasin!»",
+        sub: "G‘am-anduh sizning ostonangizga aslo yaqinlashmasin."
+      },
+      {
+        main: "«Siz mening hayot yo‘limni yorituvchi eng yorqin mayoqsiz.»",
+        sub: "Sizning o‘gitlaringiz va mehringiz menga kuch bag‘ishlaydi."
+      },
+      {
+        main: "«Onajon, qalbingizdagi ezgu niyatlaringizning barchasi ijobat bo‘lsin!»",
+        sub: "Har bir kuningiz bayramdek quvonchli o‘tsin."
+      },
+      {
+        main: "«Sizning iliq quchog‘ingiz — dunyodagi eng xotirjam makon.»",
+        sub: "Sizning mehringiz oldida butun olam ta’zim qiladi."
+      },
+      {
+        main: "«Yuzingizdagi nur, qalbingizdagi saxovat hech qachon so‘nmasin!»",
+        sub: "Siz oilamizning eng qadrli toji va quvonchisiz."
+      },
+      {
+        main: "«Tug‘ilgan kuningiz muborak bo‘lsin, mening eng aziz Onajonim!»",
+        sub: "Endi esa siz uchun yozilgan maxsus tabriknoma va she’rni qarshi oling... 🌹"
+      }
+    ];
+
+    // DOM elementlari
+    const stage1 = document.getElementById('stage-1');
+    const stage2 = document.getElementById('stage-2');
+    const stage3 = document.getElementById('stage-3');
+    const btnYes = document.getElementById('btn-yes');
+    const btnNo = document.getElementById('btn-no');
+    const noResponseText = document.getElementById('no-response-text');
+    const wishText = document.getElementById('wish-text');
+    const wishSubtext = document.getElementById('wish-subtext');
+    const topControls = document.getElementById('top-controls');
+    const audioToggleBtn = document.getElementById('audio-toggle-btn');
+    const audioIcon = document.getElementById('audio-icon');
+    const audioLabel = document.getElementById('audio-label');
+    const btnExtraFireworks = document.getElementById('btn-extra-fireworks');
+    const ambientLayer = document.getElementById('ambient-layer');
+
+    /**
+     * =========================================================================
+     * 2. WEB AUDIO API — MAYIN, ROMANTIK VA BAYRAMONA INSTRUMENTAL MUSIQA
+     *    ("Happy Birthday" + mayin arfa/musiqa qutisi akkordlari)
+     * =========================================================================
+     */
+    function initAndStartMusic() {
+      try {
+        const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+        if (!state.audioCtx) {
+          state.audioCtx = new AudioContextClass();
+        }
+        if (state.audioCtx.state === 'suspended') {
+          state.audioCtx.resume();
+        }
+
+        state.isMusicPlaying = true;
+        updateAudioUI();
+
+        // Yoqimli musiqa qutisi (Music Box / Bell) ohangini chalish funksiyasi
+        const playNote = (freq, duration, delay = 0, volume = 0.12, type = 'sine') => {
+          if (!state.isMusicPlaying || !state.audioCtx) return;
+          const now = state.audioCtx.currentTime + delay;
+
+          const osc = state.audioCtx.createOscillator();
+          const harmonic = state.audioCtx.createOscillator();
+          const gainNode = state.audioCtx.createGain();
+
+          osc.type = type;
+          osc.frequency.setValueAtTime(freq, now);
+
+          // Mayin yuqori garmonika (qo'ng'iroqcha / fortepiano effekti)
+          harmonic.type = 'triangle';
+          harmonic.frequency.setValueAtTime(freq * 2, now);
+
+          const harmonicGain = state.audioCtx.createGain();
+          harmonicGain.gain.setValueAtTime(0.22, now);
+
+          gainNode.gain.setValueAtTime(0.0001, now);
+          gainNode.gain.exponentialRampToValueAtTime(volume, now + 0.04);
+          gainNode.gain.exponentialRampToValueAtTime(0.0001, now + duration);
+
+          osc.connect(gainNode);
+          harmonic.connect(harmonicGain);
+          harmonicGain.connect(gainNode);
+          gainNode.connect(state.audioCtx.destination);
+
+          osc.start(now);
+          harmonic.start(now);
+          osc.stop(now + duration + 0.05);
+          harmonic.stop(now + duration + 0.05);
+        };
+
+        // "Tug'ilgan kuning bilan" (Happy Birthday) mayin vals ritmidagi notalari (F Major / C Major iliq tonallik)
+        const melody = [
+          // "Tu-g'il-gan ku-ning bi-lan"
+          { f: 261.63, d: 0.45, t: 0.0 },   // C4
+          { f: 261.63, d: 0.35, t: 0.45 },  // C4
+          { f: 293.66, d: 0.85, t: 0.85 },  // D4
+          { f: 261.63, d: 0.85, t: 1.75 },  // C4
+          { f: 349.23, d: 0.85, t: 2.65 },  // F4
+          { f: 329.63, d: 1.50, t: 3.55 },  // E4
+
+          // "Tu-g'il-gan ku-ning bi-lan"
+          { f: 261.63, d: 0.45, t: 5.25 },  // C4
+          { f: 261.63, d: 0.35, t: 5.70 },  // C4
+          { f: 293.66, d: 0.85, t: 6.10 },  // D4
+          { f: 261.63, d: 0.85, t: 7.00 },  // C4
+          { f: 392.00, d: 0.85, t: 7.90 },  // G4
+          { f: 349.23, d: 1.50, t: 8.80 },  // F4
+
+          // "A-ziz o-na-jon-gi-nam"
+          { f: 261.63, d: 0.45, t: 10.50 }, // C4
+          { f: 261.63, d: 0.35, t: 10.95 }, // C4
+          { f: 523.25, d: 0.85, t: 11.35 }, // C5
+          { f: 440.00, d: 0.85, t: 12.25 }, // A4
+          { f: 349.23, d: 0.85, t: 13.15 }, // F4
+          { f: 329.63, d: 0.85, t: 14.05 }, // E4
+          { f: 293.66, d: 1.40, t: 14.95 }, // D4
+
+          // "Tu-g'il-gan ku-ning bi-lan!"
+          { f: 466.16, d: 0.45, t: 16.55 }, // Bb4
+          { f: 466.16, d: 0.35, t: 17.00 }, // Bb4
+          { f: 440.00, d: 0.85, t: 17.40 }, // A4
+          { f: 349.23, d: 0.85, t: 18.30 }, // F4
+          { f: 392.00, d: 0.85, t: 19.20 }, // G4
+          { f: 349.23, d: 1.80, t: 20.10 }  // F4
+        ];
+
+        // Iliq fon akkordlari
+        const chords = [
+          { f: 174.61, d: 2.5, t: 0.85 },  // F3
+          { f: 130.81, d: 2.5, t: 3.55 },  // C3
+          { f: 130.81, d: 2.5, t: 6.10 },  // C3
+          { f: 174.61, d: 2.5, t: 8.80 },  // F3
+          { f: 174.61, d: 2.5, t: 11.35 }, // F3
+          { f: 233.08, d: 2.2, t: 14.95 }, // Bb3
+          { f: 174.61, d: 2.5, t: 17.40 }, // F3
+          { f: 174.61, d: 2.5, t: 20.10 }  // F3
+        ];
+
+        const playSequence = () => {
+          if (!state.isMusicPlaying) return;
+          melody.forEach(n => playNote(n.f, n.d * 1.25, n.t, 0.13, 'sine'));
+          chords.forEach(c => playNote(c.f, c.d * 1.3, c.t, 0.055, 'triangle'));
+        };
+
+        playSequence();
+        if (state.musicTimer) clearInterval(state.musicTimer);
+        state.musicTimer = setInterval(playSequence, 22500);
+      } catch (err) {
+        console.warn("Audio ishga tushirishda xatolik:", err);
+      }
+    }
+
+    function toggleMusic() {
+      if (!state.audioCtx) {
+        initAndStartMusic();
+        return;
+      }
+      if (state.isMusicPlaying) {
+        state.isMusicPlaying = false;
+        state.audioCtx.suspend();
+      } else {
+        state.isMusicPlaying = true;
+        state.audioCtx.resume();
+      }
+      updateAudioUI();
+    }
+
+    function updateAudioUI() {
+      if (state.isMusicPlaying) {
+        audioIcon.textContent = "🎵";
+        audioLabel.textContent = "Musiqa: Yoqilgan";
+      } else {
+        audioIcon.textContent = "🔇";
+        audioLabel.textContent = "Musiqa: O‘chirilgan";
+      }
+    }
+
+    audioToggleBtn.addEventListener('click', toggleMusic);
+
+    /**
+     * =========================================================================
+     * 3. CANVAS EFFEKTLARI: MUSHAKBOZLIK (FEYERVERK), KONFETTI, YULDUZ VA YURAKLAR
+     * =========================================================================
+     */
+    const canvas = document.getElementById('fx-canvas');
+    const ctx = canvas.getContext('2d');
+    let width = canvas.width = window.innerWidth;
+    let height = canvas.height = window.innerHeight;
+
+    window.addEventListener('resize', () => {
+      width = canvas.width = window.innerWidth;
+      height = canvas.height = window.innerHeight;
+    });
+
+    const fireworks = [];
+    const particles = [];
+    const floatingHearts = [];
+    const confettiPieces = [];
+    const bgStars = [];
+
+    // Orqa fondagi miltillovchi yulduzchalar
+    for (let i = 0; i < 85; i++) {
+      bgStars.push({
+        x: Math.random() * width,
+        y: Math.random() * height,
+        r: Math.random() * 1.9 + 0.5,
+        alpha: Math.random(),
+        speed: Math.random() * 0.02 + 0.006,
+        gold: Math.random() > 0.35
+      });
+    }
+
+    const fireworkColors = [
+      '#FFD166', // Oltin
+      '#FF5E9C', // Yorqin pushti
+      '#FF9EBB', // Mayin pushti
+      '#C77DFF', // Binafsha
+      '#FFF3B0', // Champagne oq-oltin
+      '#FF477E'  // Atirgul qizil-pushti
+    ];
+
+    class Firework {
+      constructor(startX, targetY) {
+        this.x = startX ?? (Math.random() * width * 0.8 + width * 0.1);
+        this.y = height;
+        this.targetY = targetY ?? (Math.random() * height * 0.42 + height * 0.1);
+        this.speed = Math.random() * 3.5 + 6.5;
+        this.angle = -Math.PI / 2 + (Math.random() - 0.5) * 0.22;
+        this.vx = Math.cos(this.angle) * this.speed;
+        this.vy = Math.sin(this.angle) * this.speed;
+        this.color = fireworkColors[Math.floor(Math.random() * fireworkColors.length)];
+        this.trail = [];
+        this.exploded = false;
+      }
+
+      update() {
+        this.trail.push({ x: this.x, y: this.y });
+        if (this.trail.length > 8) this.trail.shift();
+
+        this.x += this.vx;
+        this.y += this.vy;
+        this.vy += 0.06; // Gravitatsiya
+
+        if (this.vy >= 0 || this.y <= this.targetY) {
+          this.exploded = true;
+          createExplosion(this.x, this.y, this.color);
+        }
+      }
+
+      draw() {
+        ctx.save();
+        for (let i = 0; i < this.trail.length; i++) {
+          const p = this.trail[i];
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, 2, 0, Math.PI * 2);
+          ctx.fillStyle = this.color;
+          ctx.globalAlpha = i / this.trail.length;
+          ctx.fill();
+        }
+        ctx.restore();
+      }
+    }
+
+    function createExplosion(x, y, baseColor) {
+      const count = window.innerWidth < 640 ? 48 : 75;
+      const isHeartShape = Math.random() > 0.72; // Ba'zi mushaklar yurak shaklida ochiladi!
+
+      for (let i = 0; i < count; i++) {
+        let vx, vy;
+        if (isHeartShape) {
+          const t = (Math.PI * 2 * i) / count;
+          const hx = 16 * Math.pow(Math.sin(t), 3);
+          const hy = -(13 * Math.cos(t) - 5 * Math.cos(2 * t) - 2 * Math.cos(3 * t) - Math.cos(4 * t));
+          const scale = (Math.random() * 0.12 + 0.24);
+          vx = hx * scale;
+          vy = hy * scale;
+        } else {
+          const angle = (Math.PI * 2 * i) / count + (Math.random() - 0.5) * 0.15;
+          const speed = Math.random() * 5.2 + 1.5;
+          vx = Math.cos(angle) * speed;
+          vy = Math.sin(angle) * speed;
+        }
+
+        particles.push({
+          x,
+          y,
+          vx,
+          vy,
+          alpha: 1,
+          decay: Math.random() * 0.015 + 0.011,
+          color: Math.random() > 0.3 ? baseColor : fireworkColors[Math.floor(Math.random() * fireworkColors.length)],
+          size: Math.random() * 2.6 + 1.2
+        });
+      }
+    }
+
+    function spawnFloatingHeart() {
+      floatingHearts.push({
+        x: Math.random() * width,
+        y: height + 20,
+        size: Math.random() * 14 + 10,
+        vy: -(Math.random() * 1.4 + 0.8),
+        vx: (Math.random() - 0.5) * 0.8,
+        alpha: Math.random() * 0.55 + 0.35,
+        color: Math.random() > 0.4 ? '#ff5e9c' : '#ffd166',
+        wobble: Math.random() * Math.PI * 2
+      });
+    }
+
+    function spawnConfetti() {
+      confettiPieces.push({
+        x: Math.random() * width,
+        y: -15,
+        w: Math.random() * 8 + 5,
+        h: Math.random() * 5 + 3,
+        vy: Math.random() * 2.2 + 1.3,
+        vx: (Math.random() - 0.5) * 1.6,
+        rot: Math.random() * 360,
+        rotSpeed: (Math.random() - 0.5) * 6,
+        color: fireworkColors[Math.floor(Math.random() * fireworkColors.length)],
+        alpha: 0.9
+      });
+    }
+
+    function drawHeartShape(ctx, x, y, size, color, alpha) {
+      ctx.save();
+      ctx.translate(x, y);
+      ctx.globalAlpha = alpha;
+      ctx.fillStyle = color;
+      ctx.beginPath();
+      const topCurveHeight = size * 0.3;
+      ctx.moveTo(0, topCurveHeight);
+      ctx.bezierCurveTo(0, 0, -size / 2, 0, -size / 2, topCurveHeight);
+      ctx.bezierCurveTo(-size / 2, (size + topCurveHeight) / 2, 0, (size + topCurveHeight) / 1.3, 0, size);
+      ctx.bezierCurveTo(0, (size + topCurveHeight) / 1.3, size / 2, (size + topCurveHeight) / 2, size / 2, topCurveHeight);
+      ctx.bezierCurveTo(size / 2, 0, 0, 0, 0, topCurveHeight);
+      ctx.closePath();
+      ctx.fill();
+      ctx.restore();
+    }
+
+    function animateCanvas() {
+      ctx.clearRect(0, 0, width, height);
+
+      // 1. Miltillovchi yulduzchalar (barcha bosqichlarda)
+      for (const s of bgStars) {
+        s.alpha += s.speed;
+        if (s.alpha > 1 || s.alpha < 0.15) s.speed *= -1;
+        ctx.save();
+        ctx.globalAlpha = Math.max(0.1, Math.min(1, s.alpha));
+        ctx.fillStyle = s.gold ? '#ffd166' : '#ffffff';
+        ctx.beginPath();
+        ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.restore();
+      }
+
+      // 2. Mushakbozlik raketalari
+      for (let i = fireworks.length - 1; i >= 0; i--) {
+        fireworks[i].update();
+        fireworks[i].draw();
+        if (fireworks[i].exploded) {
+          fireworks.splice(i, 1);
+        }
+      }
+
+      // 3. Mushakbozlik uchqunlari
+      for (let i = particles.length - 1; i >= 0; i--) {
+        const p = particles[i];
+        p.x += p.vx;
+        p.y += p.vy;
+        p.vy += 0.045;
+        p.vx *= 0.985;
+        p.vy *= 0.985;
+        p.alpha -= p.decay;
+
+        if (p.alpha <= 0) {
+          particles.splice(i, 1);
+          continue;
+        }
+
+        ctx.save();
+        ctx.globalAlpha = p.alpha;
+        ctx.fillStyle = p.color;
+        ctx.shadowBlur = 10;
+        ctx.shadowColor = p.color;
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.restore();
+      }
+
+      // 4. Konfetti (2 va 3-bosqichlarda)
+      if (state.currentStage >= 2 && confettiPieces.length < 65 && Math.random() < 0.35) {
+        spawnConfetti();
+      }
+      for (let i = confettiPieces.length - 1; i >= 0; i--) {
+        const c = confettiPieces[i];
+        c.x += c.vx + Math.sin(c.rot * 0.05) * 0.5;
+        c.y += c.vy;
+        c.rot += c.rotSpeed;
+
+        if (c.y > height + 20) {
+          confettiPieces.splice(i, 1);
+          continue;
+        }
+
+        ctx.save();
+        ctx.translate(c.x, c.y);
+        ctx.rotate((c.rot * Math.PI) / 180);
+        ctx.globalAlpha = c.alpha;
+        ctx.fillStyle = c.color;
+        ctx.fillRect(-c.w / 2, -c.h / 2, c.w, c.h);
+        ctx.restore();
+      }
+
+      // 5. Yuqoriga uchuvchi yurakchalar (2 va 3-bosqichlarda)
+      if (state.currentStage >= 2 && floatingHearts.length < 28 && Math.random() < 0.14) {
+        spawnFloatingHeart();
+      }
+      for (let i = floatingHearts.length - 1; i >= 0; i--) {
+        const h = floatingHearts[i];
+        h.wobble += 0.04;
+        h.x += h.vx + Math.sin(h.wobble) * 0.6;
+        h.y += h.vy;
+
+        if (h.y < -30) {
+          floatingHearts.splice(i, 1);
+          continue;
+        }
+        drawHeartShape(ctx, h.x, h.y, h.size, h.color, h.alpha);
+      }
+
+      requestAnimationFrame(animateCanvas);
+    }
+
+    // Bir nechta ketma-ket mushakbozlik uchirish
+    function launchSalvo(count = 5) {
+      for (let i = 0; i < count; i++) {
+        setTimeout(() => {
+          fireworks.push(new Firework());
+        }, i * 280);
+      }
+    }
+
+    /**
+     * =========================================================================
+     * 4. 1-BOSQICH INTERAKSIYALARI ("Yo'q" va "Ha ❤️" tugmalari)
+     * =========================================================================
+     */
+    btnNo.addEventListener('click', () => {
+      const msg = funnyLovingNoResponses[state.noClickCount % funnyLovingNoResponses.length];
+      state.noClickCount++;
+
+      noResponseText.style.opacity = '0';
+      setTimeout(() => {
+        noResponseText.textContent = msg;
+        noResponseText.style.opacity = '1';
+      }, 140);
+
+      // "Ha ❤️" tugmasi yanada jozibador va kattaroq bo'ladi
+      state.yesScale = Math.min(1.38, state.yesScale + 0.07);
+      btnYes.style.setProperty('--yes-scale', state.yesScale);
+
+      // "Yo'q" tugmasi hazilomuz biroz siljiydi
+      const offsetX = (Math.random() - 0.5) * 44;
+      const offsetY = (Math.random() - 0.5) * 18;
+      btnNo.style.transform = `translate(${offsetX}px, ${offsetY}px) scale(0.95)`;
+    });
+
+    btnYes.addEventListener('click', () => {
+      startCelebrationStage();
+    });
+
+    /**
+     * =========================================================================
+     * 5. 2-BOSQICH: 1 DAQIQALIK BAYRAM VA TILAKLAR PARADI
+     * =========================================================================
+     */
+    function switchStage(fromEl, toEl) {
+      fromEl.classList.remove('stage-visible');
+      fromEl.classList.add('stage-hidden');
+      toEl.classList.remove('stage-hidden');
+      toEl.classList.add('stage-visible');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function startCelebrationStage() {
+      state.currentStage = 2;
+
+      // Musiqani yoqish (foydalanuvchi "Ha" bosganidan so'ng)
+      initAndStartMusic();
+      topControls.classList.remove('hidden');
+      topControls.classList.add('flex');
+
+      // Sahifani almashtirish
+      switchStage(stage1, stage2);
+
+      // Dastlabki tantanali mushakbozlik salyuti
+      launchSalvo(7);
+
+      // 1 daqiqa davomida muntazam mushakbozliklar
+      state.fireworkInterval = setInterval(() => {
+        if (state.currentStage === 2) {
+          fireworks.push(new Firework());
+          if (Math.random() > 0.45) {
+            setTimeout(() => fireworks.push(new Firework()), 350);
+          }
+        }
+      }, 1150);
+
+      // 12 ta tilakni 60 soniya davomida (har 5 soniyada) navbatma-navbat ko'rsatish
+      let wishIndex = 0;
+      showWish(birthdayWishes[wishIndex]);
+
+      state.wishInterval = setInterval(() => {
+        wishIndex++;
+        if (wishIndex < birthdayWishes.length) {
+          showWish(birthdayWishes[wishIndex]);
+        }
+      }, 5000);
+
+      // Aniq 60 soniyadan (1 daqiqadan) so'ng Yakuniy sahifaga (3-bosqichga) o'tish
+      state.celebrationTimer = setTimeout(() => {
+        startFinaleStage();
+      }, 60000);
+    }
+
+    function showWish(wishObj) {
+      const wrapper = document.getElementById('wish-display-wrapper');
+      wrapper.classList.remove('wish-enter');
+      wrapper.classList.add('wish-exit');
+
+      setTimeout(() => {
+        wishText.textContent = wishObj.main;
+        wishSubtext.textContent = wishObj.sub;
+        wrapper.classList.remove('wish-exit');
+        wrapper.classList.add('wish-enter');
+      }, 450);
+    }
+
+    /**
+     * =========================================================================
+     * 6. 3-BOSQICH: YAKUNIY GULLAR VA SHE'R SAHIFASI
+     * =========================================================================
+     */
+    function startFinaleStage() {
+      if (state.currentStage === 3) return;
+      state.currentStage = 3;
+
+      if (state.wishInterval) clearInterval(state.wishInterval);
+      if (state.fireworkInterval) clearInterval(state.fireworkInterval);
+
+      // Orqa fonni iliq gul-yorug'lik ranglariga o'tkazish
+      document.body.classList.add('finale-bloom');
+
+      // Yakuniy sahifaga o'tish
+      switchStage(stage2, stage3);
+
+      // Tantanali mushakbozlik salyuti
+      launchSalvo(8);
+
+      // Atirgul barglari va oltin yulduzchalar yog'dusini yaratish
+      createBloomingPetals();
+    }
+
+    function createBloomingPetals() {
+      const petals = ['🌸', '🌹', '✨', '💖', '🌺', '🌷'];
+      for (let i = 0; i < 26; i++) {
+        const el = document.createElement('div');
+        el.className = 'falling-petal text-xl sm:text-2xl select-none';
+        el.textContent = petals[i % petals.length];
+        el.style.left = `${Math.random() * 98}vw`;
+        el.style.setProperty('--fall-dur', `${Math.random() * 7 + 9}s`);
+        el.style.setProperty('--fall-delay', `${Math.random() * 8}s`);
+        el.style.setProperty('--drift-x', `${(Math.random() - 0.5) * 140}px`);
+        ambientLayer.appendChild(el);
+      }
+    }
+
+    // Yakuniy sahifada qo'shimcha mushakbozlik tugmasi
+    btnExtraFireworks.addEventListener('click', () => {
+      launchSalvo(7);
+    });
+
+    // Sahifa yuklanganda yulduzli fon animatsiyasini boshlash
+    window.addEventListener('load', () => {
+      animateCanvas();
+    });
+  </script>
+</body>
+</html>
